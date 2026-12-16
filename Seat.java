@@ -4,7 +4,7 @@ public class Seat {
     private int number;
     private String status;
 
-    public Seat(int row, int number {
+    public Seat(int row, int number) {
         this.row = row;
         this.number = number;
         this.status = "Свободно";
